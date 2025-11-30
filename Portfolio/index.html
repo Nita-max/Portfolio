@@ -1,0 +1,127 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nita Waghchaure - Portfolio</title>
+  <meta name="description" content="Professional Full-Stack Java Developer Portfolio" />
+  <style>
+    :root{
+      --bg:#f7f8fa;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0b6cf5;
+      --radius:12px
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#0b1724;}
+    .container{max-width:980px;margin:36px auto;padding:24px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .brand{display:flex;align-items:center;gap:12px;}
+    .avatar{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,#e6eefc,#f8fbff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);}
+    h1{margin:0;font-size:24px;}
+    p.lead{margin:6px 0;color:var(--muted);font-size:15px;line-height:1.4;}
+    .actions{display:flex;gap:10px;}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid rgba(11,108,245,0.12);background:linear-gradient(180deg,#ffffff,#f6fbff);color:var(--accent);transition:all 0.2s ease-in-out;}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(11,108,245,0.2);}
+    .btn.ghost{background:transparent;border:1px solid rgba(11,108,245,0.08);color:#0b1724;}
+    main{margin-top:22px;display:grid;grid-template-columns:1fr 320px;gap:18px;}
+    @media (max-width:880px){main{grid-template-columns:1fr;}}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(13,38,77,0.06);}
+    .about h2{margin-top:0;}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px;}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+    @media (max-width:680px){.projects{grid-template-columns:1fr;}}
+    .project{border-radius:10px;padding:12px;border:1px solid #eef3ff;background:linear-gradient(180deg,#ffffff,#fbfdff);}
+    .project h3{margin:0 0 6px;}
+    .tech{font-size:13px;color:var(--muted);}
+    aside .section{margin-bottom:14px;}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;}
+    .skill{padding:6px 8px;border-radius:8px;background:#f1f5f9;font-size:13px;}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">NW</div>
+        <div>
+          <h1>Nita Sanjay Waghchaure</h1>
+          <p class="lead">Full-Stack Java Developer student building dynamic web applications with front-end and back-end functionality.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="files/NitaResume.pdf" download>Download Resume</a>
+        <a class="btn ghost" href="https://github.com/Nita-max" target="_blank">GitHub</a>
+      </div>
+    </header>
+
+```
+<main>
+  <section>
+    <div class="card about">
+      <h2>About</h2>
+      <p>Hi — I'm Nita, a Full-Stack Java Developer student with a passion for building dynamic web apps and backend systems. I enjoy clean, maintainable code and end-to-end solutions using Java, MySQL, PHP, and front-end technologies. Currently working on college case studies and practical projects, seeking internships and junior developer roles.</p>
+      <div class="meta">
+        <div>📍 India</div>
+        <div>🎓 Graduate: BCS</div>
+        <div>🎓 Postgraduate: MCA (appearing)</div>
+        <div>📧 neetawaghchaure97@gmail.com</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Bank Management System</h3>
+          <p class="tech">Java, OOP, File I/O</p>
+          <p style="margin-top:8px"><a href="https://github.com/Nita-max/BankProject" target="_blank">View on GitHub</a></p>
+        </div>
+        <div class="project">
+          <h3>Java Case Study & UML</h3>
+          <p class="tech">Java, UML, Documentation</p>
+          <p style="margin-top:8px"><a href="https://github.com/Nita-max/Java_CaseStudy1" target="_blank">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="card section">
+      <h3>Skills</h3>
+      <div class="skills">
+        <div class="skill">Java</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">PHP</div>
+        <div class="skill">HTML/CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Git</div>
+        <div class="skill">Data Structures</div>
+      </div>
+    </div>
+
+    <div class="card section">
+      <h3>Contact</h3>
+      <p class="muted">Click the button to send me an email directly:</p>
+      <a class="btn" href="mailto:neetawaghchaure97@gmail.com?subject=Portfolio%20Contact" target="_blank">Email Me</a>
+    </div>
+
+    <div class="card section">
+      <h3>Links</h3>
+      <p class="small"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nita-waghchaure-1b7b0b2bb" target="_blank">https://www.linkedin.com/in/nita-waghchaure-1b7b0b2bb</a></p>
+      <p class="small"><strong>GitHub:</strong> <a href="https://github.com/Nita-max" target="_blank">github.com/Nita-max</a></p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div>Made with ❤️ • Nita Waghchaure • 2025 </div>
+</footer>
+```
+
+  </div>
+</body>
+</html>
